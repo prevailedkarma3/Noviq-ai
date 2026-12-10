@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVIQ AI — Powered by NEO</title>
+<style>
+:root{--bg:#090812;--panel:#141224;--line:#29233f;--purple:#9b5cff;--blue:#39b9ff;--text:#f5f2ff;--muted:#aaa3bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#241343 0,transparent 35%),var(--bg);color:var(--text);font:15px Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0915ee;backdrop-filter:blur(12px)}
+.logo{font-size:22px;font-weight:800;letter-spacing:2px}.logo span{color:var(--purple)}button{border:0;border-radius:10px;padding:11px 16px;background:linear-gradient(100deg,var(--purple),var(--blue));color:white;font-weight:700}
+main{max-width:1100px;margin:auto;padding:50px 5%}.hero{text-align:center;padding:45px 0}.tag{color:#bca0ff;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(38px,8vw,68px);margin:15px 0}.hero h1 span{background:linear-gradient(90deg,var(--purple),var(--blue));background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}.card{background:linear-gradient(145deg,#19152a,#100e1b);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:8px 0}.card p{color:var(--muted);line-height:1.5;font-size:14px}.chat{max-width:720px;margin:20px auto;background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:18px}.chatbox{display:flex;gap:8px;margin-top:18px}.chatbox input{min-width:0;flex:1;background:#0b0914;border:1px solid var(--line);border-radius:10px;padding:13px;color:white}.reply{color:#cfc4e8;min-height:22px;line-height:1.5}.section-title{text-align:center;margin-top:55px}.price{font-size:28px;font-weight:800}.muted{color:var(--muted)}footer{text-align:center;padding:35px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:520px){main{padding-top:25px}.hero{padding:25px 0}.chatbox{flex-direction:column}.chatbox button{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="logo">NOVIQ<span> AI</span></div><button onclick="document.getElementById('chat').scrollIntoView({behavior:'smooth'})">Open NEO</button></header>
+<main>
+<section class="hero"><div class="tag">YOUR ALL-IN-ONE AI WORKSPACE</div><h1>Meet <span>NEO.</span></h1><p>One place to create, learn, research, write, and build.<br><b>NOVIQ AI — Powered by NEO.</b></p></section>
+<section class="chat" id="chat"><h2>💬 Chat with NEO</h2><p class="muted">Hey! I'm NEO, your AI assistant. What are we creating today?</p><div class="reply" id="reply">This is a demo chat. Connect an AI service to enable real answers.</div><div class="chatbox"><input id="prompt" placeholder="Message NEO..." /><button onclick="demoReply()">Send</button></div></section>
+<h2 class="section-title">Your AI tools</h2><div class="grid">
+<div class="card"><h3>✍️ AI Writing</h3><p>Draft ideas, captions, messages, and more.</p></div>
+<div class="card"><h3>🎨 Image Studio</h3><p>Turn creative ideas into image prompts and artwork workflows.</p></div>
+<div class="card"><h3>💻 Code Assistant</h3><p>Get help understanding and building code.</p></div>
+<div class="card"><h3>🔎 Research</h3><p>Organize topics and explore information.</p></div>
+<div class="card"><h3>📚 Study Helper</h3><p>Break down lessons and practice concepts.</p></div>
+<div class="card"><h3>🎬 Video Ideas</h3><p>Plan scripts, concepts, and short-form content.</p></div>
+</div>
+<h2 class="section-title">Choose your plan</h2><div class="grid">
+<div class="card"><h3>Free</h3><div class="price">$0</div><p>Core NEO access with limited usage.</p><button>Current plan</button></div>
+<div class="card"><h3>Noviq Plus</h3><div class="price">Coming soon</div><p>Higher usage limits and premium tools when available.</p><button>Coming soon</button></div>
+</div>
+<h2 class="section-title">Admin panel preview</h2><div class="card"><h3>⚙️ NOVIQ Admin</h3><p>Future admin area for managing users, plans, feature access, and usage limits. This preview is not a secure admin system.</p><p class="muted">Demo stats: Users — 0 · Premium members — 0 · Requests — 0</p></div>
+</main><footer>NOVIQ AI · Powered by NEO</footer>
+<script>
+function demoReply(){const v=document.getElementById('prompt').value.trim();document.getElementById('reply').textContent=v?'NEO demo: Your message was received. Real AI replies will work after we connect the secure backend.':'Type a message first.';}
+</script>
+</body></html>
